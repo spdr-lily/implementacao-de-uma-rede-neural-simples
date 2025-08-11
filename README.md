@@ -1,1 +1,10 @@
 # implementacao-de-uma-rede-neural-simples
+* Esse código implementa um modelo de rede neural para classificar as espécies de flores do conjunto de dados Iris, um clássico em aprendizado de máquina.
+* As bibliotecas necessárias são importadas, incluindo TensorFlow, Keras e Scikit-learn.
+* O conjunto de dados Iris é carregado, contendo quatro características por amostra (como comprimento e largura das sépalas e pétalas) e três possíveis classes de flores.
+* A variável X armazena as características, enquanto y armazena os rótulos das classes, que são posteriormente transformados em um formato one-hot encoded para serem usados na função de perda categórica durante o treinamento.
+* Em seguida, os dados são divididos em conjuntos de treino, validação e teste.
+  * O conjunto de treino é usado para ajustar os parâmetros da rede, o conjunto de validação serve para monitorar o desempenho do modelo durante o treinamento, e o conjunto de teste é usado para avaliar a generalização do modelo final.
+* O modelo de rede neural é definido com três camadas densas: a primeira camada tem 64 neurônios, a segunda 32 neurônios, ambas usando a função de ativação ReLU, e a camada de saída possui 3 neurônios, correspondendo às três classes do conjunto de dados, com a função de ativação softmax.
+* O modelo é compilado utilizando o otimizador Adam e a função de perda categórica, adequada para classificação multiclasse.
+* 
